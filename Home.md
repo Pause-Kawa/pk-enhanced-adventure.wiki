@@ -13,7 +13,6 @@ Enhanced Adventure is a data pack that provides quality-of-life and useful items
 * Higuru Temple
 * Swamp Mansory
 
-
 ## Items
 * Alchemist Registry
 * Ancient Tablet
@@ -21,7 +20,6 @@ Enhanced Adventure is a data pack that provides quality-of-life and useful items
 * Magnet Hook
 * Phenix Pepper on a Stick
 * Potion of Teleportation
-
 
 ## Mobs
 ### Passive
@@ -31,7 +29,6 @@ Enhanced Adventure is a data pack that provides quality-of-life and useful items
 * Higuru Skeleton
 * Higuru Guardian
 * Zombified Steam Worker
-
 
 ## Mechanics
 * Bewitchment
