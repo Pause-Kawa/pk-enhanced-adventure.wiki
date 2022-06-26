@@ -1,5 +1,5 @@
 # Description
 
-Swamp Mansions are new structures that are generated in [Swamp](https://minecraft.fandom.com/wiki/Swamp) and [Mangrove Swamp](https://minecraft.fandom.com/wiki/Swamp#Mangrove_swamp) biomes. They are made of several rooms that contain some treasures and potions, protected by some hostile mobs like Witches, Evokers, Vindicators, Vexes... 
+Swamp Mansions are new structures that are generated in [Swamp](https://minecraft.fandom.com/wiki/Swamp) and [Mangrove Swamp](https://minecraft.fandom.com/wiki/Swamp#Mangrove_swamp) biomes. They are made of several rooms that contain treasures and potions, protected by some hostile mobs like Witches, Evokers, Vindicators, Vexes... 
 
 Swamp Mansions hide a secret item called the [**Alchemist Registry**](https://github.com/Pause-Kawa/pk-enhanced-adventure/wiki/Alchemist-Registry). This item allow you to convert a villager with no profession into an [**Alchemist**](https://github.com/Pause-Kawa/pk-enhanced-adventure/wiki/Alchemist), who sells slightly better potions that the ones you can brew, but also and especially [**Potion of Teleportation**](https://github.com/Pause-Kawa/pk-enhanced-adventure/wiki/Potion-of-Teleportation) and [**Memorial Excerpts**](https://github.com/Pause-Kawa/pk-enhanced-adventure/wiki/Memorial-Excerpt) that will make your exploration sessions more comfortable.
