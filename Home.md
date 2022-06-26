@@ -11,7 +11,7 @@ Enhanced Adventure is a data pack that provides quality-of-life and useful items
 ## Structures
 * Ancient Steam Fortress
 * Higuru Temple
-* Swamp Mansory
+* Swamp Mansion
 
 ## Items
 * Alchemist Registry
