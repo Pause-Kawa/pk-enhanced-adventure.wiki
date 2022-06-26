@@ -11,10 +11,10 @@ Enhanced Adventure is a data pack that provides quality-of-life and useful items
 ## Structures
 * Ancient Steam Fortress
 * Higuru Temple
-* Swamp Mansion
+* [Swamp Mansion](https://github.com/Pause-Kawa/pk-enhanced-adventure/wiki/Swamp-Mansion)
 
 ## Items
-* Alchemist Registry
+* [Alchemist Registry](https://github.com/Pause-Kawa/pk-enhanced-adventure/wiki/Alchemist-Registry)
 * Ancient Tablet
 * Memorial Excerpt
 * Magnet Hook
@@ -23,7 +23,7 @@ Enhanced Adventure is a data pack that provides quality-of-life and useful items
 
 ## Mobs
 ### Passive
-* Alchemist (Villager)
+* [Alchemist (Villager)](https://github.com/Pause-Kawa/pk-enhanced-adventure/wiki/Alchemist)
 * Steam Worker (Villager)
 ### Hostile
 * Higuru Skeleton
